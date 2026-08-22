@@ -29,7 +29,7 @@ entry.image = Image("entry.png");
 bullet.image = Image("bullet.png");
 
 // Load watermark logo
-logo.image = Image("watermark.png");
+logo.image = Image("watermark-nixos.svg");
 logo.sprite = Sprite(logo.image);
 logo.sprite.SetZ(Z_UI);
 logo.h = logo.image.GetHeight();
